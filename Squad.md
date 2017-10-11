@@ -28,4 +28,5 @@ Leave your current squad
 
 * /sq invite <yes/no>
 
-Accept / reject an invite (If an invitation was sent)
+Accept / reject an invite (If an invitation was sent).
+Note that noinvites do not apply to squad invites.
