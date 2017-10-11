@@ -14,12 +14,12 @@ If the squad leader leaves the game, everything in the squad is kicked out.
 Below is a list of squad commands.
 These commands can be used as long as you are in already in a party.
 
-* /sq create <squadname> 
+* /sq create `squadname` 
 
 NOTE: requires officer or leader status in your party, only officers and leader can create squads.
 Anyone who created the squad will automatically become the squad leader
 
-* /sq join <squadname>
+* /sq join `squadname`
 
 Join squad if squad is not set to private
 
@@ -27,7 +27,7 @@ Join squad if squad is not set to private
 
 Leave your current squad
 
-* /sq invite <yes/no>
+* /sq invite `yes/no`
 
 Accept / reject an invite (If an invitation was sent).
 Note that noinvites do not apply to squad invites.
