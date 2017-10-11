@@ -25,11 +25,11 @@ List all (offline & online) members of your party
 
 List all parties present in the current game
 
-* /p create <partyname>
+* /p create `partyname`
 
 Creates party. Anyone who created the party automatically becomes the party leader.
 
-* /p join <partyname>
+* /p join `partyname`
 
 Join party - request will be processed in other ways if party has a non-public join mode.
 
@@ -41,12 +41,12 @@ Leave your current party
 
 Teleport to party home (Requires your leader to set one!)
 
-* /p chat <main/party/squad>
+* /p chat `main/party/squad`
 
 Switches which chat channel you talk to.
 Adding "@" in front of your message will send it to global/main regardless of whatever channel you are at.
 
-* /p invite <yes/no>
+* /p invite `yes/no`
 
 Accept/ reject an invite (If an invitation is sent to you)
 
