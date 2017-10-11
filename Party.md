@@ -27,10 +27,9 @@ List all parties present in the current game
 
 * /p create <partyname>
 
-Creates party
+Creates party. Anyone who created the party automatically becomes the party leader.
 
 * /p join <partyname>
-
 
 Join party - request will be processed in other ways if party has a non-public join mode.
 
