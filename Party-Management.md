@@ -1,6 +1,6 @@
 The page lists all the commands to manage your own party!
 
-*/p officer <playername>
+* /p officer <playername>
 
 Promote player to officer status. Officers can kick & invite players and accept / reject players (if party is set to join request mode)
 
