@@ -4,7 +4,7 @@ They can only hold up till 7 members.
 Benefits of being in a squad include;
 
 * Know the health of your fellow squad members via a hud display at the left corner
-* An additional new chat channel - squad chat
+* An additional new private chat, squad chat, which is only accessible by fellow squad members.
 * Same benefits as party
 
 NOTE that squads do not last permanently.
