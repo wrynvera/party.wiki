@@ -1,2 +1,3 @@
 Welcome to the party wiki!
-WIP
+
+Use the navigation panel to the right to access information.
