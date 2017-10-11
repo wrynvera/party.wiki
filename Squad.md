@@ -17,6 +17,7 @@ These commands can be used as long as you are in already in a party.
 * /sq create <squadname> 
 
 NOTE: requires officer or leader status in your party, only officers and leader can create squads.
+Anyone who created the squad will automatically become the squad leader
 
 * /sq join <squadname>
 
