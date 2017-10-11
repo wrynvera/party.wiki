@@ -1,14 +1,14 @@
 This page list the various commands server admins can use to deal with their players.
 
-* /p forcedisband <partyname> (requires ban)
+* /p forcedisband `partyname` (requires ban)
 
 Disband a party
 
-* /p forcejoin <partyname> (requires ban)
+* /p forcejoin `partyname` (requires ban)
 
 Join a party regardless of its active/request/private mode
 
-* /p forcekick <playername> (requires kick)
+* /p forcekick `playername` (requires kick)
 
 Kick a player out of his party
 
