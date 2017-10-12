@@ -21,6 +21,7 @@ Party and squad chats can be identified with an extra [PARTY:`partyname`] tag in
 Additionally to prevent overwhelming nametags, I would suggest to include this in your minetest.conf
 
 `unlimited_player_transfer_distance = false`
+
 `player_transfer_distance = <max distance before player is hidden>`
 
 This ensures that after a certain length, taken from `player_transfer_distance`, players including their nametags will no longer be visible.
