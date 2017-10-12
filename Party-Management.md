@@ -21,6 +21,10 @@ Disband your party. Automatically kicks all players out and reset their values
 
 Rename your party.
 
+* /p colour `colour`
+
+Change the colour of your party tag.
+
 * /p sethome
 
 Set a home for your party. Party members can teleport to this home using "/p home"
