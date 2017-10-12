@@ -6,7 +6,7 @@ Disband your squad and kick everyone out
 
 * /sq disband `squadname`
 
-Only for party leaders. Allow party leaders to disband a squad by the name of <squadname>
+Only for party leaders. Allow party leaders to disband a squad by the name of `squadname`
 
 * /sq lock `open/private`
 
