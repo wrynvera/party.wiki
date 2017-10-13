@@ -44,4 +44,4 @@ In private mode: No one can join the party, unless an officer / leader invites t
 * /p title `playername` `title`
 
 Gives a player a title in party/ squad chat.
-If given a title, player message in party/ squad chat will appear like this "[Party/Squad] <title> playername: <message>"
+If given a title, player message in party/ squad chat will appear like this "[Party/Squad] <`title` playername>: <message>"
