@@ -1,6 +1,8 @@
 Squads are subgroups of parties. (You need to be in a party to join a squad)
 They can only hold up till 7 members.
 
+![](https://i.imgur.com/Tlw0d5q.png)
+
 Benefits of being in a squad include;
 
 * Know the health of your fellow squad members via a hud display at the left corner
